@@ -166,7 +166,7 @@ function SignUp() {
 export default function Spottisphone() {
   const title = 'Spottisphone board — Robin Blocks';
   const description =
-    'An assembled, tested board that turns an old telephone into a voice-message phone for your family. Coming early 2027.';
+    'An assembled, tested board that turns an old rotary telephone into a voice-message phone for your family. Coming early 2027.';
   return (
     <>
       <Head>
@@ -183,7 +183,7 @@ export default function Spottisphone() {
       <style dangerouslySetInnerHTML={{ __html: CSS }} />
       <main className="page">
         <div className="eyebrow">Spottisphone</div>
-        <h1>Turn an old telephone into a voice-message phone for your family</h1>
+        <h1>Turn an old rotary telephone into a voice-message phone for your family</h1>
         <p className="lede">
           Lift the handset and your new messages play. Dial 0 to leave one for everyone. A light glows when something
           new arrives, and the phone’s own bell rings. No screens, no apps.
@@ -225,8 +225,8 @@ export default function Spottisphone() {
         <ul>
           <li>
             The carrier board, assembled and tested: an ESP32-S3 Wi-Fi module, USB-C, an earpiece amplifier, a
-            microphone amplifier with automatic gain, a bell driver, and connectors for the dial or keypad, the hook
-            switch and a light.
+            microphone amplifier with automatic gain, a bell driver, and connectors for the rotary dial, the
+            hook switch and a light.
           </li>
           <li>A stick-on 2.4 GHz Wi-Fi antenna.</li>
           <li>Five pre-crimped leads, one for each connector.</li>
@@ -241,7 +241,7 @@ export default function Spottisphone() {
         <h2>What else you’ll need</h2>
         <p>This is a build-it-yourself project. As well as the board, you’ll need:</p>
         <ul>
-          <li>an old telephone, rotary or push-button;</li>
+          <li>an old rotary telephone (the board has no keypad inputs, so it won’t work with a push-button phone);</li>
           <li>a microphone insert and an RGB LED (the build guide lists the parts);</li>
           <li>a 5 V USB-C charger;</li>
           <li>some soldering, and a multimeter;</li>
@@ -254,10 +254,10 @@ export default function Spottisphone() {
           The <a href={GUIDE}>build guide</a> takes you through it, from the phone to the relay.
         </p>
 
-        <h2>Open source</h2>
+        <h2>Free for non-commercial use</h2>
         <p>
-          The firmware, the relay server and the board design are free to read, build and improve, for non-commercial
-          use: <a href={REPO}>github.com/spottisphone/spottisphone</a>.
+          The firmware, the relay server and the board design are free to read, build and improve:{' '}
+          <a href={REPO}>github.com/spottisphone/spottisphone</a>.
         </p>
 
         <footer>
